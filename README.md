@@ -12,10 +12,7 @@
 
 ## المصدر
 
-الصور الأصلية في مجلد Google Drive باسم «ChatGPT Preview»:
-https://drive.google.com/drive/folders/1SOeQCh1zdSJ3bIx-RqnGAU4fv8HJDhir
-
-الملفات: `01-logos.jpg` إلى `08-deck.jpg` (لم تُعدّل).
+الصور الأصلية محفوظة في Google Drive لدى صاحب المشروع، والملفات: `01-logos.jpg` إلى `08-deck.jpg` (لم تُعدّل).
 
 ## التحديث
 
