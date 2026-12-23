@@ -52,8 +52,9 @@ main{padding-bottom:8px}
 .sec-head h2{margin:0;font-size:clamp(19px,3.2vw,26px);font-weight:700}
 .sec-head .en{margin-inline-start:auto;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 
-.grid{display:grid;gap:clamp(14px,2.2vw,22px);grid-template-columns:1fr}
+.grid{display:grid;gap:clamp(14px,2.2vw,22px);grid-template-columns:1fr;align-items:start}
 @media (min-width:780px){.grid{grid-template-columns:repeat(2,1fr)}}
+.grid.one{grid-template-columns:1fr}
 .card{margin:0;display:flex;flex-direction:column;overflow:hidden;border-radius:16px;
   background:linear-gradient(180deg,#13293A,#0E2230);border:1px solid rgba(255,255,255,.08);
   transition:border-color .2s ease,transform .2s ease}
@@ -133,7 +134,7 @@ body.locked{overflow:hidden}
         <h2>الهوية البصرية</h2>
         <span class="en">Identity</span>
       </div>
-      <div class="grid">
+      <div class="grid one">
       <figure class="card">
         <button class="shot" type="button" data-title="الشعار — ثلاثة اتجاهات" data-en="Logo concepts"
                 aria-label="تكبير الصورة: الشعار — ثلاثة اتجاهات">
@@ -194,7 +195,7 @@ body.locked{overflow:hidden}
         <h2>المطبوعات الدعائية</h2>
         <span class="en">Print</span>
       </div>
-      <div class="grid">
+      <div class="grid one">
       <figure class="card">
         <button class="shot" type="button" data-title="بوستر وبروشور" data-en="Poster & brochure"
                 aria-label="تكبير الصورة: بوستر وبروشور">
@@ -218,7 +219,7 @@ body.locked{overflow:hidden}
         <h2>السوشيال ميديا</h2>
         <span class="en">Social</span>
       </div>
-      <div class="grid">
+      <div class="grid one">
       <figure class="card">
         <button class="shot" type="button" data-title="منشورات حملة ضمان ستين" data-en="Social posts"
                 aria-label="تكبير الصورة: منشورات حملة ضمان ستين">
@@ -279,7 +280,7 @@ body.locked{overflow:hidden}
         <h2>العرض التقديمي</h2>
         <span class="en">Presentation</span>
       </div>
-      <div class="grid">
+      <div class="grid one">
       <figure class="card">
         <button class="shot" type="button" data-title="خطة تجهيز المكاتب 2027" data-en="Presentation deck"
                 aria-label="تكبير الصورة: خطة تجهيز المكاتب 2027">
